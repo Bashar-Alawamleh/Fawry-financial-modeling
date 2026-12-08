@@ -12,7 +12,7 @@
 
 ---
 
-> **Overview:** End-to-end financial modeling, cash flow, equity valuation, cost of capital, and leverage analysis for **Fawry**, packaged with full Excel workbooks, a formal written report, and an executive presentation deck.
+> **Project Overview:** Full financial modeling, cash flow, valuation, cost of capital, and leverage study on **Fawry**, built across Excel workbooks, a written report, and a 13-slide presentation deck.
 
 ---
 
@@ -20,15 +20,15 @@
 
 ```text
 Fawry-financial-modeling/
-├── fawry.svg                                           # Repository header graphic
-├── README.md                                           # Main project documentation
+├── fawry.svg                                           # Root banner graphic
+├── README.md                                           # Main project overview, findings & conclusion
 ├── 01-financial-model/
-│   ├── README.md                                       # Financial model structure & methodology
-│   ├── Phase1DataAbdullahBashar (1) (1).xlsx            # Phase 1 statements, forecasts & ratios
-│   └── FinalPhase12AbdullahBashar2 (2).xlsx             # Full Phase 1 & 2 model (FCFF, EV, WACC, leverage)
+│   ├── README.md                                       # Workbook tabs & modeling structure
+│   ├── Phase1DataAbdullahBashar (1) (1).xlsx            # Phase 1 statements, projections & ratios
+│   └── FinalPhase12AbdullahBashar2 (2).xlsx             # Combined Phase 1 & 2 model (FCFF, EV, WACC, leverage)
 ├── 02-final-report/
-│   ├── README.md                                       # Written report overview
-│   └── FinalReport_Fawry_Bashar.docx                   # Company overview & investment summary report
+│   ├── README.md                                       # Report structure & summary
+│   └── FinalReport_Fawry_Bashar.docx                   # Company analysis, competition & valuation report
 └── 03-presentation/
-    ├── README.md                                       # Presentation deck overview
-    └── Fawry-earnings-presentationBashar&Abdullah.pptx # 13-slide investor & earnings deck
+    ├── README.md                                       # Deck structure & overview
+    └── Fawry-earnings-presentationBashar&Abdullah.pptx # 13-slide investor & financial presentation
