@@ -1,6 +1,6 @@
 # 📊 01 — Financial Model & Valuation Workbook (`DFIN609`)
 
-Excel financial modeling workbooks for **Fawry** (`Phase1DataAbdullahBashar (1) (1).xlsx` and `FinalPhase12AbdullahBashar2 (1).xlsx`), built under a **14%** Telecom & Digital Services sector growth rate and **22.5%** corporate tax rate[cite: 2, 3, 5, 7].
+Excel financial modeling workbooks for **Fawry** built under a **14%** Telecom & Digital Services sector growth rate and **22.5%** corporate tax rate[cite: 2, 3, 5, 7].
 
 ---
 
