@@ -1,6 +1,6 @@
 # 📄 02 — Final Report
 
-Executive summary and investment analysis report for **Fawry** (`FinalReport_Fawry_Bashar.docx`), prepared for **DFIN609: Data Driven and Financial Modelling (Spring 2026)**[cite: 2, 9].
+Executive summary and investment analysis report for **Fawry** (`FinalReport_Fawry_Bashar.docx`), prepared for **DFIN609: Data Driven and Financial Modelling
 
 ---
 
@@ -13,7 +13,7 @@ Executive summary and investment analysis report for **Fawry** (`FinalReport_Faw
 
 ### 2. Investment Summary
 * **Financial Analysis & 2026 Forecast (+14% Sector Growth):** Compares FY2025 actuals against FY2026 projections (**Revenue:** EGP 8.65B → EGP 9.86B; **EBIT:** EGP 4.05B → EGP 4.61B; **Net Profit:** EGP 2.91B → EGP 3.57B), highlighting a **46.77%** operating margin and common-size efficiency.
-* **Firm Valuation & WACC Assumptions:** Summarizes Enterprise Value expansion from **EGP 51.87B** (2025) to **EGP 66.06B** (2026), positive FCFF/NPV cash generation, and baseline WACC inputs (**Tax Rate:** 22.5%, **Beta:** 0.83, **Cost of Debt:** 3.71%, **WACC:** 28.47%)[cite: 3, 5].
+* **Firm Valuation & WACC Assumptions:** Summarizes Enterprise Value expansion from **EGP 51.87B** (2025) to **EGP 66.06B** (2026), positive FCFF/NPV cash generation, and baseline WACC inputs (**Tax Rate:** 22.5%, **Beta:** 0.83, **Cost of Debt:** 3.71%, **WACC:** 28.47%).
 
 ---
 
